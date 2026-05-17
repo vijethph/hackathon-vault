@@ -1,0 +1,27 @@
+[submodule "elecsoc-makerthon"]
+	path = elecsoc-makerthon
+	url = git@github.com:vijethph/elecsoc-makerthon.git
+[submodule "career-os"]
+	path = career-os
+	url = git@github.com:vijethph/careeros.git
+[submodule "stripe-acp-workshop"]
+	path = stripe-acp-workshop
+	url = git@github.com:vijethph/stripe-acp-workshop.git
+[submodule "timeclock-pro"]
+	path = timeclock-pro
+	url = git@github.com:vijethph/timeclock-pro.git
+[submodule "suimiuil"]
+	path = suimiuil
+	url = git@github.com:vijethph/suimiuil.git
+[submodule "PlanPilot"]
+	path = PlanPilot
+	url = git@github.com:vijethph/PlanPilot.git
+[submodule "card-whisperer"]
+	path = card-whisperer
+	url = git@github.com:vijethph/card-whisperer.git
+[submodule "Voxify"]
+	path = Voxify
+	url = git@github.com:Adwerse/Voxify.git
+[submodule "chat-aggregator"]
+	path = chat-aggregator
+	url = git@github.com:divyumsinghal/chat-aggregator.git
